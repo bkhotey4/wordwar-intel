@@ -1,0 +1,251 @@
+{
+ "generatedAt": "2026-12-06T15:45:24.810Z",
+ "ruleVersion": "iw-v6-trial",
+ "theaters": [
+  {
+   "id": "taiwan_strait",
+   "name": "台海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、1 項次要指標觸發；另有 1 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "聯合戰備警巡（國防部原文、中國官方發布或 2 家以上媒體）",
+     "summary": "12/05 4 家媒體報導共軍「聯合戰備警巡」，共機 23 架次（中天新聞網、太報 TaiSounds、中華民國國防部- 全球資訊網）。",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pSkRxUVItdTZKbElHdnRmNi1tTjZTTHJNdUhoNmxaeVZucHdZZC1tclNWQVc3SXdrbjktMl9iMFRrV0FTSGhxa3hiS01TZWRacFFiVlRDdVBaaFBGa0VkZGN0ODJSTlBIR0RuTkhRQVg?oc=5",
+       "publisher": "中華民國國防部- 全球資訊網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yemxlaldMM1hHbmtFOW1lTEFNa2ZVN1M1bDByaWxhZTNiN01sNHgxVlhNeWNtelh3d0xjVmNVREE3NkZGc3A1OG0tU21XOFFzMXVZ?oc=5",
+       "publisher": "中天新聞網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qTlpEWVRNVTc0NmltME5kTkhJMWstMUpQQ2FheVhYQVRnQndmbHFDWnhfeFlHbW5mbjRpR3JEVGE2LTlCeEpQMGgxdkZHUXhIam5nczlKZkFtR3lf?oc=5",
+       "publisher": "太報 TaiSounds"
+      }
+     ]
+    },
+    {
+     "name": "中國海警進入金門、馬祖限制水域或登檢台灣船隻（2 家以上媒體）",
+     "summary": "12/06 6 家媒體報導中國海警進入金門、馬祖限制水域或登檢台灣船隻：-4艘陸海警船侵擾金門海域 海巡前推併航驅離",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ITXhfcXBxbl81Qy1oYnRUTmVJNXFYVXNFYWhtNktDOHo5V3dDejRhTUVJbHR4Z1lsTXowYVhuYnBCdXhpV2pxWjhQbmFEUFhqekgxX2FJOXRndw?oc=5",
+       "publisher": "金門日報"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RkdnUV9UNjI3RkpVZmw4QUVnUE5MQm1OWC0xOVJkbU1kNWl5bXJrakxoUjU0Q1ZuajlmYVFsUEVKcHVSSlpXY3JOLTdvaWdNQThFekdHUDI4LVI4enZHdk1sTDZYaWctYVk3ZFl3?oc=5",
+       "publisher": "中時新聞網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pa19pZmQxMmNzTHZBZnlQcmg1RXZTX1M5c3BHTGJwOHo0d0wwSGpuWmhQUWl0XzZDYXlvS1dNVHNLVGVBQ3MxX1lkc25kUXdDaTRDUERWMFNJbFE0cHVkaW1jN2E0bUpOc0lqd3cwVQ?oc=5",
+       "publisher": "知新聞"
+      }
+     ]
+    },
+    {
+     "name": "海巡署官方新聞稿：中國海警闖入金門、馬祖、東沙限制水域或在台灣周邊「巡查」（試行，只顯示）",
+     "summary": "海巡署近 72 小時發布 2 則中國海警闖入或侵擾新聞稿：中國海警3101暗船侵擾東沙水域 海巡台南艦全程監控強勢驅離（近 30 天共 6 則）",
+     "sources": [
+      {
+       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170615&ctNode=650&mp=999",
+       "publisher": "海洋委員會海巡署（官方新聞稿）"
+      },
+      {
+       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170609&ctNode=650&mp=999",
+       "publisher": "海洋委員會海巡署（官方新聞稿）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran_gulf",
+   "name": "美伊戰爭與荷莫茲海峽",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、2 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "美軍打擊或攔截行動",
+     "summary": "美聯社12月4日報導，美軍中央司令部稱一架美軍飛機於12月3日（週四）擊毀一艘由伊朗革命衛隊自伊朗中部海岸發射、企圖在荷莫茲海峽佈放爆炸水雷的無人艇，為當週第二艘遭擊毀者。事件僅知日期，時間以當日00:00記。",
+     "sources": [
+      {
+       "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+       "publisher": "Associated Press（News4JAX轉載）"
+      }
+     ]
+    },
+    {
+     "name": "美軍海上封鎖持續或擴大",
+     "summary": "海灣新聞12月3日直播頁記錄，美軍中央司令部發言人霍金斯上校表示，美軍已準備好反制伊朗突破海上封鎖的任何嘗試（只知日期，記為12月3日00:00 UTC）；法新社12月2日稿亦描述美軍一面協助商船通過荷莫茲、一面持續封鎖伊朗港口。美國總統川普12月1日稱不再需要與伊朗達成協議。封鎖仍在持續。",
+     "sources": [
+      {
+       "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566",
+       "publisher": "Gulf News"
+      },
+      {
+       "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3008780",
+       "publisher": "Arab News PK（法新社）"
+      }
+     ]
+    },
+    {
+     "name": "美軍航艦集中中東海域（USNI 週報 2 艘以上）",
+     "summary": "USNI 11/30 週報：中東海域有 2 艘航艦（門檻 2）：Theodore Roosevelt（Arabian Sea）、George H.W. Bush（Arabian Sea）。",
+     "sources": [
+      {
+       "url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+       "publisher": "USNI News Fleet Tracker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europe_security",
+   "name": "歐洲與北約東翼",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、0 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "戰機緊急升空、機場關閉或交戰規則變更",
+     "summary": "12/06 2 家媒體報導戰機升空或機場關閉：Romania scrambles F-16 fighter jets in response to airborne object",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1feWtGd0wyM1R4UkdJWWJWRGtsMG9QSnp1LVVBR194dnY3MjhsWU9wLXB1QVYzU0cyVjBmaFJSSGlTckI3U081b2h2ZzNoT1kycGtRLWFrU2YxdjhqQUpvTHRKR0_SAXBBVV95cUxNLUlTLXVoeEFGaVJiSWVKcHZCN2RCaFVHVFdVbUZyY21HcGl4MTFtVDZGbHhsdnFuWExuekkxNjVLTHpfQVZEWWxTbUVna05EN2ZlV0VHbTdEbjlrX0RUazE2d2Z0ZWMyem5ZMURqT25i?oc=5",
+       "publisher": "Українська правда"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTGJuOFBsZ21BNWxERy1waGYxR2JNQk8tWHEwSmlMUDRqM2JpemNpeGg1YnlLdjZaMFl4eHBtejEzeFoxSHlkbzNRYUJRTkNaNFRkYldoQjk3U2I0V0Y4RjNEQUFwU0NkenFnU1JZUWJiNHY0N2huRnAydHNkdEloVzl0ZFVFb3E3ZjlzemFOMFpOZ0FuOU0tQmFWMG5KZk0yOFRXNGV1SDRoMVgxdU16a2FkT1ZtaUUt?oc=5",
+       "publisher": "UA.NEWS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukraine_front",
+   "name": "烏俄戰爭",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、1 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "能源設施遭打擊比例上升",
+     "summary": "RTÉ綜合法新社、路透社12月2日報導：烏克蘭能源部副部長涅克拉索夫稱俄軍夜間攻擊造成第聶伯彼得羅夫斯克、札波羅熱、基洛沃格勒、敖德薩、蘇米、哈爾科夫、切爾卡瑟與切爾尼戈夫8州停電；切爾尼戈夫地方當局稱攻擊能源設施後全市斷電（人口逾20萬）。烏空軍稱同夜77架無人機中12處遭擊中。停電原因與受損設施為烏方說法，未獨立證實。",
+     "sources": [
+      {
+       "url": "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
+       "publisher": "RTÉ（綜合AFP、Reuters）"
+      },
+      {
+       "url": "https://t.me/s/kpszsu/101292",
+       "publisher": "烏克蘭空軍（Telegram）"
+      }
+     ]
+    },
+    {
+     "name": "戰線推進或撤退（外部評估）",
+     "summary": "美國戰爭研究所（ISW）12月3日評估稱，烏軍近期在康斯坦丁尼夫卡－德魯日基夫卡戰術區推進，俄軍則在斯拉維揚斯克以東推進；後者依據烏軍消息稱俄軍已奪取萊－奧列克山德里夫卡。ISW同時指出其引用的地理定位影像多為滲透或打擊，未直接顯示推進。",
+     "sources": [
+      {
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026",
+       "publisher": "ISW／Critical Threats"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korea_peninsula",
+   "name": "朝鮮半島",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻",
+   "triggered": []
+  },
+  {
+   "id": "south_china_sea",
+   "name": "南海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、0 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "中菲海上衝突（水砲、衝撞、雷射，2 家以上媒體）",
+     "summary": "12/06 30 家媒體報導中菲海上衝突（水砲、衝撞、雷射）：陸海警船南海射水砲驅離菲艦| 兩岸要聞| 兩岸",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wTTRWTWRDM2RDeUw0WmhZSW5wZHpaR0Nmc3dQVmlhV09RVHBuVS1DS0VBRjlmeVkya3hDWG1XTkpwNEpway1oNVRxc1FQa2dl?oc=5",
+       "publisher": "UDN"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXIya2J5Unc5Y2tqUVhFY1dhX2VNTUx5cl90RnV6Y3hWYndNdi1oQWNFa2NBbGtIaVR1eUcwTFpzLTlIRFNsRU12bzM3VjVBOU5JOWdNbUgzWFRtanZVcFFGMXNuWVgzYkZabmtjSGxYZjdLU2plN2Z6enVGZHJkZ0VRa2ZLcDc5bWNZaDJJMlI4Wi1oYWJTTFplclVrZlRjTlY2Z1JsQVd0RklyNzRjVtIBtgFBVV95cUxObmxxV0RycDB0aFhhYnZ2U3JTT09nellvanNNM1BIbkw3X21NNTRRUWRKekxZT0lMenJJcVRlaHFYb0Q4R3pZOTRKVDdzWmtsNVN2ZnR2WmU0WXM1NnlMa2pGZnNiY3V0N25rWG1VSnhyYmxUSzVkSm8yYlF2My05MENXN09ldXF2dGlta0xaUTFOY0hTR3ZWMmFXMnNsdExuUVRjbmlQRlZhRVpPWndjZlR6dl82UQ?oc=5",
+       "publisher": "ThePrint"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjBaRDBNWXJMb19CcFlJUmRLV1BNRFFJSkJkN1hzN0ROcDZwOTZCX0pWLUtUSHRoc2FiY3BOaVNFdjVXd0hRbUlGbG15NWFDNXd2eEVpYVN1YjhVUDM1OExscEV5LU5wZVVtdm9lVkpUaDdTU0hUTGpIZ0xrZmVsbWpPN3dGbXV6V3ZDRkZFcFlSRXp0TG0xOWlyRQ?oc=5",
+       "publisher": "The China-Global South Project"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middle_east",
+   "name": "以巴、黎巴嫩與紅海",
+   "level": 1,
+   "levelName": "無升級跡象（戰事持續中）",
+   "reason": "沒有指標超過門檻",
+   "triggered": []
+  }
+ ],
+ "reports": [
+  {
+   "id": "scs-ccg4304-second-water-cannon-30m-us-lipton-20261206",
+   "title": "中國海警4304號12月5日下午再從約30公尺對菲海巡發射水砲、水柱打中艦橋玻璃：美國駐菲大使6日聲明譴責，要求中方停止在菲專屬經濟海域未授權科研",
+   "theater": "south_china_sea",
+   "asOf": "2026-12-06T07:32:00.000Z"
+  },
+  {
+   "id": "ukraine-zaporizhzhia-shevchenkivskyi-4-killed-balabyne-fab3000-20261205",
+   "title": "俄軍12月5日空襲札波羅熱市舍甫琴科區、4死7傷：同日巴拉比內遭三噸級FAB-3000炸彈擊中前地下學校防護所2死",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-05T19:22:00.000Z"
+  },
+  {
+   "id": "iran-f16-friendly-fire-initial-review-ukmto-four-vessels-20261205",
+   "title": "美媒引知情人士稱F-16荷莫茲墜海初步研判可能遭美軍友機誤擊：五角大廈未證實，UKMTO稱兩天內阿聯外海至少4船遇襲、3名船員送醫",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-05T22:36:00.000Z"
+  },
+  {
+   "id": "ukraine-kaniv-dam-p09-closed-25-kh101-36-hits-20261205",
+   "title": "俄軍12月5日晨以多型飛彈打擊切爾卡瑟州卡尼夫、水壩公路封閉：烏空軍稱25枚Kh-101全數擊落但36處遭命中，澤倫斯基稱全國4死",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-05T09:42:00.000Z"
+  },
+  {
+   "id": "scs-tansuo2-ccg4304-water-cannon-teresa-magbanua-20261205",
+   "title": "中國海警船12月5日在北伊羅戈西北外海對菲海巡「馬格巴努亞號」發射水砲：菲方稱最近僅73公尺，中國海警稱在「東沙以東」依海警法處置",
+   "theater": "south_china_sea",
+   "asOf": "2026-12-05T11:14:00.000Z"
+  },
+  {
+   "id": "iran-f16-ditched-oman-saronic-fujairah-desh-viraat-20261205",
+   "title": "美軍F-16戰機12月4日在荷莫茲海峽附近墜海、飛行員由無人艇救起：中央司令部稱原因調查中，伊朗先稱擊落又改稱美軍誤擊；富查伊拉外海兩天三艘油輪遭不明彈體擊中",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-05T10:47:00.000Z"
+  },
+  {
+   "id": "ukraine-kyiv-dec4-evening-ballistic-suspilne-2-killed-20261204",
+   "title": "俄軍12月4日晚以無人機與彈道飛彈接連打擊基輔、至少2死12傷：左岸民宅倒塌，公共廣播Suspilne總部受損",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-04T21:44:00.000Z"
+  }
+ ]
+}
