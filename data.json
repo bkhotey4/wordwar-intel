@@ -1,0 +1,252 @@
+{
+ "generatedAt": "2026-12-12T15:45:34.033Z",
+ "ruleVersion": "iw-v6-trial",
+ "theaters": [
+  {
+   "id": "taiwan_strait",
+   "name": "台海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻；另有 1 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "台股、台積電或新台幣單日異常下跌，或外資單日淨賣超異常（證交所）",
+     "summary": "台股加權指數 -5.3%：單日下跌 5.3%。市場波動原因很多，需搭配其他指標判讀。",
+     "sources": [
+      {
+       "url": "https://finance.yahoo.com/quote/%5ETWII",
+       "publisher": "Yahoo Finance 報價"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran_gulf",
+   "name": "美伊戰爭與荷莫茲海峽",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、3 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "美軍打擊或攔截行動",
+     "summary": "美國中央司令部稱，12月6日（週日）一架美軍飛機在警告船員後以精準彈藥癱瘓阿曼灣的安哥拉籍油輪Fogas號，無船員受傷；稱該船駛離伊朗港口後多次規避美軍、企圖突破對伊朗的封鎖。中央司令部同日初步評估12月4日F-16墜海係另一架美機錯誤鎖定所致。事件時刻未公布，observedAt以日期計。",
+     "sources": [
+      {
+       "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+       "publisher": "ABC News（引中央司令部）"
+      },
+      {
+       "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+       "publisher": "Fox News（引中央司令部）"
+      }
+     ]
+    },
+    {
+     "name": "伊朗對波灣鄰國的報復行動",
+     "summary": "卡達外交部12月8日聲明，指控伊朗攻擊卡達國營Nakilat所屬LNG船「烏姆薩拉勒號」，稱屬敵對行為與嚴重升級，保留採取必要措施的權利；船東稱該船7日在波灣遭不明物體擊中受損、無人傷。UKMTO稱7日16時32分（UTC）一艘LNG船在阿曼卡薩布東北9浬中彈起火，與該船是否同一尚未證實。伊朗歸責僅來自卡達政府，伊朗未回應。observedAt採UKMTO事件時間。",
+     "sources": [
+      {
+       "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623",
+       "publisher": "Arab News（轉載路透，引卡達外交部）"
+      },
+      {
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+       "publisher": "The National"
+      },
+      {
+       "url": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz",
+       "publisher": "The Maritime Executive"
+      }
+     ]
+    },
+    {
+     "name": "美軍海上封鎖持續或擴大",
+     "summary": "The Defense Post 12月11日報導美國持續對伊朗港口實施海上封鎖；同日伊朗波斯灣海峽管理局宣布2027年起曾靠港以色列船舶24個月內不得過荷莫茲。gCaptain 12月9日報導美軍中央司令部稱近幾個月約4,500艘商船在美軍保護下通過海峽。封鎖仍持續。",
+     "sources": [
+      {
+       "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
+       "publisher": "The Defense Post"
+      },
+      {
+       "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+       "publisher": "gCaptain"
+      }
+     ]
+    },
+    {
+     "name": "美軍航艦集中中東海域（USNI 週報 2 艘以上）",
+     "summary": "USNI 12/07 週報：中東海域有 2 艘航艦（門檻 2）：Theodore Roosevelt（Arabian Sea）、George H.W. Bush（Arabian Sea）。",
+     "sources": [
+      {
+       "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+       "publisher": "USNI News Fleet Tracker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europe_security",
+   "name": "歐洲與北約東翼",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": [
+    {
+     "name": "東翼增派兵力或擴大空防任務",
+     "summary": "瑞典軍方12月8日宣布部署愛國者防空系統至波蘭東部熱舒夫（距烏克蘭邊境約100公里），保護援烏後勤樞紐，接替過去一年由荷蘭負責的防空任務；瑞典陸軍司令佩卡里稱瑞典認真看待在北約的角色。只知宣布日期12月8日，observedAt取該日00:00。部署期間與規模未公布。據Kyiv Independent報導。",
+     "sources": [
+      {
+       "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+       "publisher": "The Kyiv Independent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukraine_front",
+   "name": "烏俄戰爭",
+   "level": 3,
+   "levelName": "高度警戒",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": [
+    {
+     "name": "能源設施遭打擊比例上升",
+     "summary": "12月10日18時至11日上午俄軍以飛彈與無人機夜襲烏克蘭多州（時間精度：事件跨夜，以11日00:00記）。路透報導：烏克蘭國家油氣公司稱赫爾松州一座熱電廠遭空投炸彈起火；烏能源部稱基輔、基輔州及另7州停電；俄國防部自稱擊中基輔州、沃倫州變電所。澤倫斯基稱目標包括變電所、水力與熱電廠（交戰方說法）。",
+     "sources": [
+      {
+       "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/",
+       "publisher": "RTÉ（轉發路透社）"
+      },
+      {
+       "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
+       "publisher": "Ukrinform"
+      }
+     ]
+    },
+    {
+     "name": "安理會、北約峰會等國際組織行動（2 家以上媒體）",
+     "summary": "12/11 3 家媒體報導聯合國、IAEA 或北約等國際組織行動：The UN Security Council will convene a meeting in response to the intensification of Russi",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRkEyVDBtUzlCWDFsUTRYQUd0Mk8xc1dHcTVCRFVMMlRZM1lkSkJXaU93RVY0TG5pVkVhcVZNbGpXWWxRZUc4Q3hvYnBTSlVZRFBXTm9PMnQ2QUQxMkd1Q0VGLXFoazV2TlNVRTVyUXl0Z0lOU2RsRlBtODNnaFdPWmx5eWxxME85UDFMYi1iUVdNRjlhUkhkWTAyVGFmdWZ5MFVCOXF4OG55TWNC?oc=5",
+       "publisher": "UA.NEWS"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkFCQjRlTmdSaWpQYWtVdVZpRVFXRnM0eHpYa3o1N1RBSjVidDdBdFRBUGhPUlRpSW5yQVRILW51aTBHVnphcWFncC1RWV85Uk1oRUJPNGJ2MW9WdmUyVHpfbDB6dFdUdTdnOWJjNXpOMkJqaTZPcWp4MDBadVp2Q2pYOFR1ODBob2FUY1JiWmt6X2kzNTdZampUS1E0UUV5dm9sU3ROYmhBRWpTYksxQjFlemFSTjVUT3ZBa1RR0gHDAUFVX3lxTE0yR0NLTVVOU3FNWEZ3UGt6RVpwdTM5TmFYYnRnaXRKUWJ3MGozampYMWdseFJRandkSV9XRHFld0dMbWxoeTd2bmFTdUp4NHdEVGdGQ1QzX2lzTnM1RVBTc1RWTm94UWYyLU81Y2FtcmdlcW81bl8zVl9UaW5pWHpndm9wbG9QUFBubnVBSkhYM1ZIbzJLM3A5THBJZ3duRWNwNFNCVk5iTVBoVnBLTHVMR2dnV2pqdmhxSkpUZmlYaEx6aw?oc=5",
+       "publisher": "Ukrinform"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXhvdmlHUWp0TXpHZHNBMFhGcGx2RXRMdlJIWkM5MnJVYUVhQUJGdkZzaHctTXJFRTZtOHM4RkV2dWIzcmR3dFRfcUZqMkRQUTBBRkRwT0ZGVnNZYjZNeU5UTTQ2TDMzSHJKb3JSZXRXN1E3TFMtbUt0dUQ4c2RQMF9iaGFfaTNxM1JOaXlJcjROMW9GNEtBVnhGR3A?oc=5",
+       "publisher": "MENAFN.com"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korea_peninsula",
+   "name": "朝鮮半島",
+   "level": 3,
+   "levelName": "高度警戒",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": [
+    {
+     "name": "北韓彈道飛彈發射（海上保安廳航行警報，或 2 家以上媒體）",
+     "summary": "12/11 8 家媒體報導北韓飛彈發射：North Korea fires missiles for 2nd straight day, South Korea fears Kim's next move",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaDBKUkdRZHpaVGhuT1lyazFra3VHY3FrTHBYelRndk90NUZRYnFVc2hpTEdabzBGU1FTNk1PbFZNYnlDbmMtQ3BTVlNmeGhFM2NLd3R5d05vc3h0a3lYTV9ERGZ5bmdOWFN6YThCOTlxVXpEOFFMSmYxYlhKZ090VGVMNjczMmszVmF0Um5EZ005SW96NXZLSU9oT3BJMUFMN0w5SnU3TXFZUzQ3R082X2stNHY0MTB3ekFGT0JWdXQ1R2dB0gHKAUFVX3lxTE1rT19kRTJxQ0VXaWsxRE15VlZzd3Y2MjFuZGxmR3d1VjVFRXNmSWVSdjdKdXVub2NaVzcwdXozUl9HT0ZhbHJnU2hJV3lZMFExYlBTSk5VOE1lN1ZuVHA5LTdOdEV1TUhfMHRTN1cwRWZPVXIwMERDWFB6bW9iVXNiSThvSzhONUNWY2lLU3dHOExSSlVWbFdDTWhXV3JWa2JYUHZOZ0M2TGJvcTZRRl92TWxjQnZRenF5TVFNeUJoajNsMkZ3SVZqNmc?oc=5",
+       "publisher": "WION"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFpoMTRUU1M2WERTdmVJMV90Z3c4OW8tUTNJV3piVVJTakxzZElQTVNqajl6VnMwVXRvSUJ6ZnRGQ2l0ai15SW03LUlfV1BGcjVobEN2RXhSLTlGMHgxWlBiTE5rcTdGZ1RFbUkwWWQ0YkFHWDBsbkl2bTRZQzA1dDFDZ1MxSS1vY3dLcktoZ21lQdIBlwFBVV95cUxPay1zQzNveno1ek1xSTQ4SElhYzBraGNWbmpYUFVDQXpvMEZCYTFKX1pHclpxRGc0aEt2bmRXRW9YWGpyNUtRak9Scy1YOEdlTE1vS04xSjJ6M1hPOVFvQ3NNdDBkbl90Q1NqeWJkRmVybXQzeXFVbkNPYmVPU0xjd3NaWDBMWDliMWNLV1RzalAwTnRxbVhR?oc=5",
+       "publisher": "MillenniumPost"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Wa0R4eTIzQzljVDZkOU1fYjluYUhGMV9YNFMySmpnRFJaVTNBeXJjcTJWUlJXcEZ0LWZQYnFyLXFPakdKNC1ZNEVTdzhrRXlBWDZRcl9fLWE4XzBIS2hSVjlR?oc=5",
+       "publisher": "재경일보"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "south_china_sea",
+   "name": "南海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": []
+  },
+  {
+   "id": "middle_east",
+   "name": "以巴、黎巴嫩與紅海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、0 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "胡塞攻擊紅海／亞丁灣船隻（2 家以上媒體）",
+     "summary": "12/12 2 家媒體報導胡塞攻擊紅海／亞丁灣船隻：Oil Prices Rebound After Houthis Say They Attacked Saudi Tanker",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkRmX20wdm8zRGNiQ0R3OFZVT3JGWlQzbVYyVjdkYmxxZ2tXTXZtWHBHZEswejdkRTk1V2lZc3dGRVZmZU8xYXpPNVhDZC1Ra3d6RVg4WUM1MXk3VHhEYnYycWtUb0FjQWg4SmloSnlLM1JkY1pYVUdtTGFHQ0tRV0JTM3ZlQ1ZRdEg0MTh1SV9aSHJLYzhjQnBB?oc=5",
+       "publisher": "EnergyNow.com"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LT3A4RlM3Smw3ai0yVEMtUm90eVVxNkFzTDNkZldsQndpYXV3eVVZeXZZQmM5VjZ1N1RKWFVTdUNVbzNjaF80Q3hEWVR4eHItczlnUHdKbEt6alplYVFsUUVNYmZTT0J0cnVMTUlB?oc=5",
+       "publisher": "news.sbs.co.kr"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "ukraine-deep-strike-planeta-azot-bolkhov-sobyanin-600-drones-20261212",
+   "title": "烏軍12月11日至12日連續兩夜深入打擊俄國軍工供應鏈：監測頻道稱諾夫哥羅德「行星」微電子廠、新莫斯科夫斯克氮肥廠與博爾霍夫半導體廠遇襲，莫斯科市長稱逾600架無人機飛向莫斯科州",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-12T08:18:00.000Z"
+  },
+  {
+   "id": "europe-serbia-baric-prva-iskra-explosion-700-injured-20261212",
+   "title": "塞爾維亞國營炸藥廠「第一火花」12月12日凌晨連環爆炸：內政部官員稱約700人受傷、至少1名消防員殉職，國防部長稱不排除蓄意破壞",
+   "theater": "europe_security",
+   "asOf": "2026-12-12T09:56:00.000Z"
+  },
+  {
+   "id": "ukraine-zaporizhzhia-two-bus-strikes-25-killed-kyiv-car-bomb-20261211",
+   "title": "札波羅熱12月11日兩輛公共運輸車遭俄軍攻擊共25死16傷：同日基輔汽車炸彈炸死北方作戰司令部副司令瑟爾琴科准將等4人",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-11T17:12:00.000Z"
+  },
+  {
+   "id": "iran-pgsa-hormuz-ban-israel-port-calls-2027-irgc-mines-20261211",
+   "title": "伊朗波斯灣海峽管理局12月10日宣布：2027年起曾靠港以色列的船舶24個月內不得通過荷莫茲；革命衛隊11日再稱兩油輪觸雷起火、未獲獨立證實",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-11T14:13:00.000Z"
+  },
+  {
+   "id": "ukraine-dec10-11-overnight-36-missiles-kherson-tpp-volyn-sumy-20261211",
+   "title": "俄軍12月10日晚至11日對烏12州夜襲完整統計：烏空軍稱擊落34枚飛彈130架無人機、23處遭命中，赫爾松熱電廠起火、沃倫變電所與蘇米橋梁受損",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-11T11:33:00.000Z"
+  },
+  {
+   "id": "ukraine-kyiv-dec10-ballistic-southern-bridge-metro-16-missiles-20261210",
+   "title": "俄軍12月10日晚以彈道飛彈分波打擊基輔：南橋遭命中、地鐵停駛一段，澤倫斯基稱不到一小時對基輔與第聶伯射16枚",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-10T20:18:00.000Z"
+  },
+  {
+   "id": "europe-kaliningrad-40000-army-zelensky-hur-putin-measures-20261210",
+   "title": "澤倫斯基12月10日引烏軍情局取得的俄方文件稱俄國計畫在加里寧格勒組建逾4萬人新合成軍團：同日普丁年終記者會稱將對威脅該飛地的言行「採取適當措施」",
+   "theater": "europe_security",
+   "asOf": "2026-12-10T17:48:00.000Z"
+  }
+ ]
+}
