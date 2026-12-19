@@ -1,0 +1,287 @@
+{
+ "generatedAt": "2026-12-19T12:45:05.964Z",
+ "ruleVersion": "iw-v6-trial",
+ "theaters": [
+  {
+   "id": "taiwan_strait",
+   "name": "台海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻；另有 1 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "新制裁、出口管制或航空公司停飛（高於 30 日常態）",
+     "summary": "12/19 11 家媒體報導新制裁或出口管制：美晶片黑名單加碼！台灣2企業遭祭更嚴出口管制 連海外製產品也受管制（近 3 天 14 篇，高於過去 30 天常態（P90 2））",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIUzhwSGFMVVNwTmZQNE1FSzBObWNSOTJPRnRoUlRGN0U4YWlFRGpTWGhJcnFZUkViYUVmcTlyblRiM0JGZTFQN3dTcmczUjQ?oc=5",
+       "publisher": "鉅亨網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ek15SFJuTHVSVzBPcWU3VDBsdHk2RkRCTlhwLTlybGVPRW1Cc1dEZ1ZJbUFDYUZLZWlVX0NGX1J5ZTJzNWRaSXd6bFF0UUttQlFTWXMwdFFtNFBHaXhiS0ZERFI?oc=5",
+       "publisher": "TradingView"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nenVzWHo3dHg2QUEzN29vNndOMThwckYyZ0k0LXR3R2FCZXRodEdxRUVSNG1WV05qMm9YbzBFaEhuR1dtbEkzZWV6VGdYdw?oc=5",
+       "publisher": "風傳媒"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran_gulf",
+   "name": "美伊戰爭與荷莫茲海峽",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、3 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "美軍打擊或攔截行動",
+     "summary": "美軍中央司令部發言人霍金斯上校12月14日稱，革命衛隊當天清晨對駐科威特（阿里薩利姆空軍基地）美軍的無人機攻擊「全部成功攔截」，並稱革命衛隊摧毀指管中心的說法不實；科威特軍方同日稱防空正應對敵對無人機攻擊。攔截屬美方說法，基地受損無獨立證據；只知日期，以14日00:00計。",
+     "sources": [
+      {
+       "url": "https://www.dailywire.com/news/u-s-hits-back-at-iranian-claims-after-tehrans-drone-attack-on-u-s-forces",
+       "publisher": "The Daily Wire（引美軍中央司令部發言人）"
+      },
+      {
+       "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+       "publisher": "ABC News"
+      }
+     ]
+    },
+    {
+     "name": "伊朗對波灣鄰國的報復行動",
+     "summary": "12月14日凌晨科威特軍方稱防空攔截敵對無人機攻擊，外交部譴責伊朗「一再的犯罪攻擊」侵犯主權並保留自衛權（官方指控）。革命衛隊經伊朗國營通訊社認領，稱以飛彈與無人機打擊阿里薩利姆空軍基地美軍無人機指管中心，作為對美方13日深夜空襲亨甘島的報復（交戰方說法）。科威特與美方未公布基地受損。",
+     "sources": [
+      {
+       "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+       "publisher": "Associated Press"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+       "publisher": "Al Jazeera"
+      },
+      {
+       "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+       "publisher": "Gulf News（彙整科威特總參謀部與外交部聲明）"
+      }
+     ]
+    },
+    {
+     "name": "美軍海上封鎖持續或擴大",
+     "summary": "美軍對伊朗港口的海上封鎖持續：Maritime Executive 12月17日報導伊朗在國際海事組織海事安全委員會指控封鎖違法，文中稱美軍中央司令部承認兩階段封鎖共使逾300艘船改道、至少15艘失去動力；CTP 12月18日分析稱封鎖自7月恢復，伊朗高層正辯論以武力突破。日期精度：以報導日為準。",
+     "sources": [
+      {
+       "url": "https://maritime-executive.com/article/iran-asserts-to-imo-that-us-blockade-is-unlawful-and-endangers-safety",
+       "publisher": "The Maritime Executive"
+      },
+      {
+       "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
+       "publisher": "Critical Threats Project（AEI）"
+      }
+     ]
+    },
+    {
+     "name": "美軍航艦集中中東海域（USNI 週報 2 艘以上）",
+     "summary": "USNI 12/14 週報：中東海域有 2 艘航艦（門檻 2）：Theodore Roosevelt（Arabian Sea）、George H.W. Bush（Arabian Sea）。",
+     "sources": [
+      {
+       "url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+       "publisher": "USNI News Fleet Tracker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europe_security",
+   "name": "歐洲與北約東翼",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": []
+  },
+  {
+   "id": "ukraine_front",
+   "name": "烏俄戰爭",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、1 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "能源設施遭打擊比例上升",
+     "summary": "烏克蘭總理科列茨基12月15日在Telegram稱，14日晚至15日凌晨俄軍攻擊使10個州設施受損，羅夫諾、日托米爾、沃倫州變電所與波爾塔瓦一條輸電線路受損、正在搶修，敖德薩港口與鐵路設施亦遭攻擊。屬烏方（交戰方）說法，未見獨立核實；觀測時間只精確到日期（夜間攻擊，以15日計）。",
+     "sources": [
+      {
+       "url": "https://en.lb.ua/news/2026/12/15/54600_koretskyi_overnight_russian.html",
+       "publisher": "LB.ua（引烏克蘭總理Telegram）"
+      }
+     ]
+    },
+    {
+     "name": "戰線推進或撤退（外部評估）",
+     "summary": "ISW 12月18日評估稱烏軍在利曼東北推進並守住熱列別茨河西岸、哈爾科夫方向清除霍普季夫卡；烏國民警衛隊司令皮夫年科同日稱已清除多布羅皮利亞城內俄軍（烏方說法，Kyiv Independent報導，未獨立證實）。日期精度：以評估日為準。",
+     "sources": [
+      {
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+       "publisher": "ISW／Critical Threats"
+      },
+      {
+       "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
+       "publisher": "Kyiv Independent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korea_peninsula",
+   "name": "朝鮮半島",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、0 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "北韓彈道飛彈發射（海上保安廳航行警報，或 2 家以上媒體）",
+     "summary": "12/17 15 家媒體報導北韓飛彈發射：N Korea launches ballistic missile into Yellow Sea",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02TlJFOThPdVVmYXktczk2Zy02Q0ZxYjZkOU84a2dGYWNvSmhtWkpRLWs4UGF4NnFVd1dxb2JITGp3X3dzV0xXcEJoYXM1QURSNVcxZnRWdWxCcDVhaGlkSjlnbXkwbUQySzh0dnRoWjRIOXlvU1FEaw?oc=5",
+       "publisher": "Taipei Times"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVZBbkhSYnMyWmJ2WVR6NHVfeEhzVXVZUURUelRTM3dhM2pad29lZ0ZkSUV3U1VBVXFSX3VfVEw4YXZ3Zl9OYW16TzdGa2EwYTZxS1FDemNuVEpIT2c4NS1yQmpSUWtPbXFuamVmenM5YUJuRVdGTWhNenV0U0NwbzJjdU05aTNvamltcWs4OEpvMmRPeWVpWlJMVmd1aXNXTVHSAaYBQVVfeXFMTk5VOXFzcXY2NEtRNmcxZHpLRU5obi11dF9wX1lhajBCSmNKQzhmSkp6aXFnckxfbk51VHVWem1XZ0RHZzBuVWhzMFRNOFNueTRXbEk0WmxPcUtDa0dWcWhLSkdxVVpFSE1lTERxOEJscEdRaGh4TWFPV1ZtR29EamF1QnB0V3dzT3dPRlZ5eVREVnJKc2RXcVFESGhSY3cxV1ltcWp3UQ?oc=5",
+       "publisher": "Kuwait Times"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXdnJKeXJCMFY5dC1xWFJzRk5LakhpaUI3OW1WdzlJSmk1SFl2WXFsZGgtME53REZOdU1tN1g5REFFb0tmWHFWUjlpLWUtZzNOUVAtU3lYclR4OFdlOW1vVtIBZkFVX3lxTFBNc1pWdGx3SGh0TkZLM3FHak8wSXltdV96Q1Q5d0wtaFBRVlVoMHZqWDU3aUl2clRWbVg2NXp1SlM2dDUtT0FsdjliV01xa2RDcmZxbzRzaUdkVm03VEItbEs5a0hQUQ?oc=5",
+       "publisher": "新唐人電視台"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "south_china_sea",
+   "name": "南海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻",
+   "triggered": []
+  },
+  {
+   "id": "middle_east",
+   "name": "以巴、黎巴嫩與紅海",
+   "level": 3,
+   "levelName": "高度警戒",
+   "reason": "2 項獨立主要指標觸發，且有官方或獨立來源",
+   "triggered": [
+    {
+     "name": "胡塞攻擊紅海／亞丁灣船隻（2 家以上媒體）",
+     "summary": "12/18 3 家媒體報導胡塞攻擊紅海／亞丁灣船隻：Attack Sinks Tanker in Gulf of Aden; Houthis Suspected of Being Behind It",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uclZmc19MbUN2M2daQnJxS0VJaVd3Vm43WHVuUTdtbDRZSmRDdWN2SVNHZmZsVXZGMTR6NTFZOU5GSGdVT21La3VrVDRpQnQwU0RFTlhRVzZkUm43OWxrTDctZTg1Y1QtMmFOaXJQcXJsWmdMb1E?oc=5",
+       "publisher": "يمن مونيتور"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUGg2SVhzWTYtVXNWMWdIWnhZZW1HNWthUWRST1Y1TmFURVBkbEhjT3JjTTNpUE1wMF9nUVZuSGx1Wk1MUlVKV1E0Znlsbkdya0VLdnV3RTJlSHhscGdrNUxiMHJWcDUzWWRtQ1dneWllNE5VVk1rMEJXYkZTbS1IS3hzQ0YxSnc1am5Qb3NsNnJFdjhMQlhZbXJYVzdSUEw2OWpaYmhzd1ZjejY2bUs1cFJpYVp5UFEyNldjc3V0cU5DWHExMnhCWXBVZmE0Sl82OGdGMVVnMUVRNmRFNHlmNkt4V3ZaMllLdFpqaGRrckzSAfYBQVVfeXFMUDF3dXNmR1RGYkU5UHRPTGZFLWNJLVktM01rcTdaVXJMaC1LQzl1Si1meGlySmpmeUtnbnhISDdER18zcGZJNzVYeDNUMEVRcG0yY2JSbDQyTXpEd2c2QlFqVFBNZFRtOXltRlFRTENBMDlFdnRNUEstejR6ZVV3VEh6YXUxZHFsNEs0XzlQamVSVDVSaUZJQ1N5Vzk5Rl83RzFWZmxJX0tEYlRTSEFVM25PaUh3aTlVeTg3REdwUUVWSGE1V2FTX1VZbVlHZ1drejgwTGg2a3ZjWjR0Vkd4Ml9Ma0JxdmJRVHlRc2RpSXV1U3pXNTVR?oc=5",
+       "publisher": "The Times of India"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUF1azBXdXdrcDZLbFVISDdFcTNiVzVKYWFwaFEtcmxGeGI5SjN3ZTFyNlFieHRsSjNobUtxUGtaWVZpc2RaTlZINW9IUzVkNF8yY21LOFl4NHBqb01mVTNncEp0Rk01N2JwNHd4VlJwV0lwOGhlU0ZXTXhETDRESVpMSXQxcmR0QUF1eDY0Nm1JMUlVeHFPeEhvX29BYjBjT2Vz?oc=5",
+       "publisher": "FlipItMoney"
+      }
+     ]
+    },
+    {
+     "name": "以色列對黎巴嫩、敘利亞、伊拉克或葉門空襲（高於 30 日常態）",
+     "summary": "12/18 30 家媒體報導以色列對黎巴嫩、敘利亞、伊拉克或葉門空襲：Israel Kills Four Nepalese Peacekeepers in Syria Artillery Strike: how 61 outlets split（近 3 天 161 則，高於 30 日常態 P90 53）",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUZRS05PTHIyZmZudnZBLS1kQ01tSFJLeXQ5V0k3YVNfdnJEUGo1TkpqelIzRE9wa3hBWjBGSmZUT19IY0lSQ2hoS3R2d3NlTzlRNDV3cTRZd0JyNEVLUDR5WTJrTG5pZUtySERlWWFmVUtkUnRGaklZVlVYU1J4cXNHWXVpN1k4LU83eVFkQlJNVUFyUFQyYnVpZmZtajg0T0xBU1k4aWhBR0R2VHpYNkNnTVNJS3RaRURDbmtRelRQQnZtRmNuSk50NUVSdVpNU1J6dmxyeHZ6Zw?oc=5",
+       "publisher": "NewsCord"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lTVcyeERjSVhNWDdWZEd1ZHpDX2ZhR3JFMHF2SGlTQW5MV2hTNjRzaGJtZFNFQVBIZ1BlTGtBWUgxWS1KaDZSUm5MZzlSaHhwZkl6MWZ1eHF3MzhuU3RJUGF2emo5bGMzaW1OOV9TRjNkQQ?oc=5",
+       "publisher": "Peradaban.id"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa1pSRG55N2F2ZGZMZWcwZFl6V2hfTkFUZE9QTFVvMkJSSW93dmxNX1dobEs5V3BaSUNKRFlBNGNiOFE4emhQeHcyUDhONEUtSHRkdjZaYklEcldIOUYzQU5lZU1rNkI2NW91OHBFRVY3dk1xelkzUGJBenVnSmo2elhwN0lqTDN0SlFLVVcwUWNNT0kxbFFFWmZ2eFRoRmlfVXBBOVFHZmNyTjF1cFUxZWxGNHdzaUxUSW9SeUlUUmFkc2V1enh5cVBKRQ?oc=5",
+       "publisher": "Washington Examiner"
+      }
+     ]
+    },
+    {
+     "name": "安理會表決、緊急會議等國際組織行動",
+     "summary": "12/19 14 家媒體報導聯合國、IAEA 或北約等國際組織行動：UN Security Council to vote on limited role for Lebanon peacekeeping mission during withdr",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU1ppeWY2OE5URXY0Tm9uVU1qdDBlbW5YMlg3cUlfMGQtTXd1cE5PRWd5LXJ5WUVUNkVHbHhQZkNaVXlxb2I4YmZBY29KbzFTS3JTc2g2Q2lMX05rWWhPVmNETGt4U1FVTHBZNVEzVTIzWlJwYVljU3g5ZkxfTnZKbmd5Ql9PczQ5eXVXem9yeUZsSEN0UGUtVURWMkNpS2NwcGFoREQxWGczMFZCX0hSeFdrMWJwTVF0dFlSQ0FYRkRZOHc?oc=5",
+       "publisher": "JNS"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLUtSTkplb09GVGhPWnRrcjNralZBU3RQQWxoSEhGVTlRWXUtcGQ5UXpwWDNobE1KWUl3RUQ4MmZROUsxWnFab0FSVlpUN0dJdW9rZG5tSW9CeGJTZVRkZ09wc2hwYVIxbldzS3hnMlhzMTRzR2FRbjl6eWZ4WWl3STVuTUtESXVTZWxqby1rV09FT1J6Y0pjWlRyQS1NajJpQnVUdmRRV2tBV2lVWXBpNmtSQndYMUtSX1JHNGNXazFuVHZj?oc=5",
+       "publisher": "Middle East Eye"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS081QXZ3NmtzSElmT0IxZnFONTFKT1BEUW53TVVGTlhURFRsUEwzSDIteVE0RUhqT3dFT2VzRDhLQi1Ub2pPcXpUQkx4aWVDRUdiSzhWMVZyV2xCLTVHeWhDaTNPeGZXdEk3OHFYY2hqZkVERGhmOG41eWpSMGNtQTdYZWxDaExrMkVzQXpGOWVLd1YwN2V3NnMwM01haVJ4ZHhNVzJMY2Jvd2d2V1VV?oc=5",
+       "publisher": "Daily Beirut"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "ukraine-gerasimov-92pct-donetsk-claim-dobropillia-cleared-ceasefire-extension-20261218",
+   "title": "格拉西莫夫12月18日稱俄軍控制頓內次克州92%、已取多布羅皮利亞周邊：ISW評估僅約79.8%，烏國民警衛隊稱已清除多布羅皮利亞城內俄軍，澤倫斯基提議節日停火延長過1月8日",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-19T10:06:00.000Z"
+  },
+  {
+   "id": "taiwan-f16-block70-third-batch-zhihang-8-yiyang-fire-20261218",
+   "title": "第3批F-16 Block 70首波3架12月18日飛抵台東志航基地、累計交機8架：賴清德促立法院速審國防預算，同日宜陽艦維修起火1名上士殉職",
+   "theater": "taiwan_strait",
+   "asOf": "2026-12-19T04:33:00.000Z"
+  },
+  {
+   "id": "korea-trump-lee-mar-a-lago-troop-costs-90b-deficit-kim-meeting-20261218",
+   "title": "川李12月18日海湖莊園第4次峰會：川普以900億美元逆差與駐軍費用施壓、稱撤軍可能性，李在明承諾國防支出朝GDP 3.5%；雙方同意協調推動美朝對話",
+   "theater": "korea_peninsula",
+   "asOf": "2026-12-19T06:35:00.000Z"
+  },
+  {
+   "id": "europe-romania-sulina-three-ships-drones-oris-sofi-captain-missing-20261218",
+   "title": "羅馬尼亞稱12月18日蘇利納運河口外3艘商船遭無人機擊中：Oris Sofi船長失蹤，羅國緊急升空6架戰機，未公開點名攻擊方",
+   "theater": "europe_security",
+   "asOf": "2026-12-18T21:04:00.000Z"
+  },
+  {
+   "id": "ukraine-crimean-bridge-rail-halt-dec18-192-drones-20261218",
+   "title": "刻赤大橋12月18日凌晨再遇襲：俄方稱烏軍無人機攻擊、鐵路停駛約5小時後恢復，前一夜梅利托波爾M-14公路橋也遭打擊",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-18T10:38:00.000Z"
+  },
+  {
+   "id": "iran-eight-tankers-24h-navig8-prestige-fujairah-irgc-us-escort-20261218",
+   "title": "路透消息來源稱24小時內至少8艘油輪遇襲創開戰紀錄：新加坡籍Navig8 Prestige過荷莫茲中彈，富查伊拉外海也有2艘受損，革命衛隊稱美軍護航船觸雷",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-18T11:05:00.000Z"
+  },
+  {
+   "id": "global-japan-three-security-documents-66-trillion-nuclear-sub-china-20261218",
+   "title": "日本內閣12月18日通過新版安保3文書：5年防衛費66.3兆日圓、研議核動力潛艦並刪除引進核武緊急例外，北京促日本恪守無核義務",
+   "theater": "global",
+   "asOf": "2026-12-18T10:18:00.000Z"
+  },
+  {
+   "id": "ukraine-ryazan-refinery-avt-408-drones-morozov-iskander-claim-20261217",
+   "title": "烏軍12月17日凌晨以無人機打擊梁贊煉油廠：烏總參稱兩座常壓蒸餾裝置起火，俄稱一夜攔截408架；烏方另稱12月1日打擊莫羅佐夫廠打亂250枚伊斯坎德爾訂單",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-17T20:03:00.000Z"
+  }
+ ]
+}
