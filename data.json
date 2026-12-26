@@ -1,0 +1,296 @@
+{
+ "generatedAt": "2026-12-26T21:45:07.238Z",
+ "ruleVersion": "iw-v6-trial",
+ "theaters": [
+  {
+   "id": "taiwan_strait",
+   "name": "台海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": [
+    {
+     "name": "日本統合幕僚監部公布中國艦艇／軍機動向",
+     "summary": "近 7 天日本公布中國艦艇／軍機動向 6 則（60 日 P95 8 則），含航艦或台灣附近通過 1 則；最新：2026-12-21 中国海軍艦艇（空母「遼寧」ほか３隻／沖縄本島－宮古島間北西進）。",
+     "sources": [
+      {
+       "url": "https://www.mod.go.jp/js/pdf/2026/p20261221_03.pdf",
+       "publisher": "日本統合幕僚監部"
+      }
+     ]
+    },
+    {
+     "name": "中國海警進入金門、馬祖限制水域或登檢台灣船隻（2 家以上媒體）",
+     "summary": "12/24 7 家媒體報導中國海警進入金門、馬祖限制水域或登檢台灣船隻：金門海域「平安夜」不平靜 大陸海警船編隊侵擾海巡併航強勢驅離",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vOElaX0RWQlg3YS0yZ3Y1QWNyRlZ4RTgxcHZpQ19kaUp4al9sSjRGRWhVdWlMMXVXWUZ3MFVzdmt6U1JibmtadmdFcVVPY191ZTh5d2ZlakluVHF1b1RmQ3VFNjZTWmpSb25OWGZR?oc=5",
+       "publisher": "中時新聞網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdllHRVZ3OVdVdFN4WlI1TVBjU2t6TVlFS2YyVEgzeVFLekN3bk1kR2NEWmJ2UE9hN29wcHF6cy1DWVY4ejk3R3RJTGFTYThnN3hmUVF5dFVJWW9halk4SWJHWGJxT1BaY2w4UlBERzg3eUsyZ2NOLVczTDNiQjZyS2pTMTlxR0ZlT0dRQnA2UTVnbjVFQlBqYnF1RDh4ai1TMGxtbmhUZzgxT2E2dU9YeXZfQ3F1N0tnR0UzLVdmWHpWeDlOUk11aTJwbHF1eGZzRzVZRFBqS0RxeE9Mc1JEMENoV25FZ21yME1kZHAxTm9OYTNzSGt6SnpWTDZFcHYtUnJYSHVoMlU1UVpwU2sxcXRTanRHUWxQM09ZdlJWcExfRFBBTU9ORkY4TFBCNXlWX3ExdnRSeEh0enhZVldZY01NVHdwNEhoY1dTLWgwRjVqX2lHM2c?oc=5",
+       "publisher": "Yahoo新聞"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LSFZZblVLcGJNTU4tbDVXaDhCVEpLZXYwX3NEVm9WVnJWa0lKNVVsS0p3TU00dHZucGdmdlRRZjhnamFfZlNhX2NzbjlTeWh0aU9MLVdJcHJjR25vX1HSAUtBVV95cUxOdFpNNUtrUFdSQ21KNjZ1el9EdDQwYU9aVHo1cjlzenNqNlpScngwdmUzMy03WHFSX0NrbFk4Y0NHOVhnTXdDcEhVaEE?oc=5",
+       "publisher": "ETtoday新聞雲"
+      }
+     ]
+    },
+    {
+     "name": "海巡署官方新聞稿：中國海警闖入金門、馬祖、東沙限制水域或在台灣周邊「巡查」（試行，只顯示）",
+     "summary": "海巡署近 72 小時發布 1 則中國海警闖入或侵擾新聞稿：連假前夕中國海警編隊侵擾金門 海巡併航驅離強勢守護國家主權（近 30 天共 5 則）",
+     "sources": [
+      {
+       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170748&ctNode=650&mp=999",
+       "publisher": "海洋委員會海巡署（官方新聞稿）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran_gulf",
+   "name": "美伊戰爭與荷莫茲海峽",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、3 項次要指標觸發；另有 1 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "美軍打擊或攔截行動",
+     "summary": "The Maritime Executive 12月22日報導：美軍12月22日在阿曼灣以精準彈藥癱瘓巴拿馬籍散裝船Ken G，引美軍中央司令部稱船員未受傷、推進系統完全失效；美軍對伊朗港口的海上封鎖持續。日期精確到日。",
+     "sources": [
+      {
+       "url": "https://maritime-executive.com/article/wave-of-attacks-on-gulf-shipping-as-iran-strikes-back-on-u-s-interests",
+       "publisher": "The Maritime Executive"
+      }
+     ]
+    },
+    {
+     "name": "波灣／荷莫茲／阿曼灣船舶遇襲（2 家以上媒體，UKMTO 抓不到時的備援，只顯示）",
+     "summary": "12/26 14 家媒體報導波灣／荷莫茲／阿曼灣船舶遇襲：Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkZaUnh1T0FsMlE0dm5kNHlSX2VuMHJKeW5UV1I1VnJTNFJHdmRELXZKLUh6WTBmMTdobTYyVVdoWXVPbVoxVEtsM0hXdFJGalhMUE1YOFpKNi1DeVRTWWtCanBMNFVSdXdyVlk3ZnlOXzJDV0gxX3JPbUZOcDA1M2tOcUNZUnJveElWYUV4eUVCQmY0bnQ2dExvS0JEQmtXdVBDdUNlNzBYcFZKTTV3?oc=5",
+       "publisher": "Anadolu Ajansı"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVgyc3JVanJCcmxQbmlhTzhrOExmbHdjOU9Hcjd5aE5NaEtVSFBMQ3A3OVVWQVE3V3IwZ0NydFVPdG9fOHdBWXVVMVp5OGp0VG5CYm5LRy1kd2FDVkhOal8xR0xoMWs3TVNxckVxM3Z2Tk9peVBrZEJYSnROU2tSMU5lSV9QTXNw?oc=5",
+       "publisher": "Yakın Doğu Haber"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZU9pZ0lUZlY0cXlPUU1fbVpWSk9rT2puS1lLMk9FR2hBV2tSVFVCaXVFdl9BcnpNLUM2N2VLT2EwRFVGNmhuYnJHWmllY1Q5aVdzSzVnR3ZGejdfYWRXWUJBaTAtd0pLRmgwcHVzanlrV01iTkFZWFlocS1NSUM4TGtocW1pb1hMNngteUlMTE1fUDc0NW5fWEdR?oc=5",
+       "publisher": "Breakingthenews.net"
+      }
+     ]
+    },
+    {
+     "name": "伊朗對波灣鄰國的報復行動",
+     "summary": "科威特陸軍12月22日（只知日期）稱防空系統正在應對敵對無人機與飛彈威脅、全國響起警報，未指明來源與傷亡。革命衛隊稱以地對地飛彈打擊科威特阿里薩利姆空軍基地的美軍愛國者系統，說是回應美方侵犯伊朗領空與賈斯克附近的行動；攻擊戰果為革命衛隊單方說法，美軍中央司令部未立即回應。",
+     "sources": [
+      {
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/",
+       "publisher": "The National"
+      }
+     ]
+    },
+    {
+     "name": "美軍海上封鎖持續或擴大",
+     "summary": "國際財經時報澳洲版12月26日（澳東）報導，美國自7月14日起對伊朗實施的第二度海上封鎖仍在持續；中東報12月18日亦引阿拉格齊與雷札伊，把解除海上封鎖列為談判前提。美方封鎖持續，未見解除。",
+     "sources": [
+      {
+       "url": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+       "publisher": "International Business Times Australia"
+      }
+     ]
+    },
+    {
+     "name": "美軍航艦集中中東海域（USNI 週報 2 艘以上）",
+     "summary": "USNI 12/21 週報：中東海域有 2 艘航艦（門檻 2）：Theodore Roosevelt（Arabian Sea）、George H.W. Bush（Arabian Sea）。",
+     "sources": [
+      {
+       "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+       "publisher": "USNI News Fleet Tracker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europe_security",
+   "name": "歐洲與北約東翼",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要（2 項觸發，屬同一行動合併計為 1 項）、1 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "波蘭／羅馬尼亞／波羅的海國家領空遭侵犯",
+     "summary": "12/27 9 家媒體報導領空遭侵犯：Polish military reports Russian drone entered its airspace",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGVCczFBUTMyakRxU29xcjZRRzUyeVhyQjJ1aHVoeWNIVTd3X0JGV2haOHFSZHRvWEdpcXZadjRSeXJZdV90bkZ5SERCTDFBNmhDOG1yWElkcnh3LUkza0FWX2dJakNCMTJJR2d3QVc1R01tN3VIaWxKMndoYzhjQ1o1TGJIR05DUGlSanJEYW1KWXV2Y3AxU3ln?oc=5",
+       "publisher": "Operativ Məlumat Mərkəzi"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUR2YU1YU0ZlUm1vdlU5UXlDR2xyWmJCRnlkVTlrS2RyeEhfaXEzMWVPeUFnY292SE9WeVVoaldsc050NU83MGJLcGVzdDJab2VadXFQZVlCSlhjQ0dqNTVHN0pnYzYxS1BwTDdnTXc3SGdpak5fZ3F2TVE0TGc2UmRUaXBRWVAwNnZXbEdjZDY0aWk0emk1QnZXRmVUdWk5YVlTTDJ6MG14QXd6MlNqSGN0MTJCd0ViWnVKNzFSd3B2WUZNYTg3MHNqYU4yTGIwQVVDRHRFcTXSAd4BQVVfeXFMUFJCZFV0azl0NzY1NE02dFFSTm45SnNlNjZCcTJKU3BIcHNwZDRXa04yMC1xdW1UV082aUdoaWJzT21Qa1d5Q3QtbXVxZjI2eFBzVEc0VFFpbVNiWXdRblNUUlAtczBmLTY1SVF6TEFibG0zb2hYQVJObmFxR2hOR095UG5tYnczQ3pIcGRQakZrWmY4RUZfaEFyXzd3cnVCbnQzSEVOVzhRR2JjSkhaZW80M2JaYkN3OVRjUVJIVmttMkJhQVZqTXVxV2xVVDBBVTNldzVnRzhobzRMSUN3?oc=5",
+       "publisher": "Times Now"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdTFkTlVDMVo1M0luRl9TSlZqR1Z3cFVyRFFYbFhvUlVHNFNkZzdEdU5BVFZFX2dMdkJES1c0R3lZdlY1RXBKT2tEbk1uZmFpSlR2dEtmRGVMUUJKZUptYUpDamhzMElKcVZrZGVpYWY3T0dUTXQzQzhFWHlEcUlhVUt2SkxSRnMzOUJ2UVEyVTZKbzF6VDU1VFlpS1Z5NmUwTE1tQnI4YWdLaTZkWlUwTEU2d3RaQkszdGNTTTd4OTJMc2pXZ2tJN9IBzgFBVV95cUxQRzhkZG1uR2k4RDkxcE5pX0QtbEExUmtVUFJDNmxpdzBmMnpPM0RmN1VoaVZhZ2trNi1Mamk5RllmckVoUElLUndiZUV2Ylh6TDVpQkVfQWRhVnlvZ2xTQWxfTGVVVThqdXJ3U3NVTmpWelY4VGltN0tXQnF0QkREbXNUTE9PUV8teWVzWThQOTU2UE5BTXIybTBLZV8tVmFZaHcxbXdPMGZTektENHdBVUpCU016d2FVamJDNzhEdjVBeHVKYzJ2a3ZIOVBZdw?oc=5",
+       "publisher": "LIGA.net"
+      }
+     ]
+    },
+    {
+     "name": "戰機緊急升空、機場關閉或交戰規則變更",
+     "summary": "12/27 9 家媒體報導戰機升空或機場關閉：Polish Fighter Jets Intercept Russian Il-20 Spy Plane Over Baltic Sea",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDdHT1N6RnVyck0zdkFERVNmM1pIQjk3SV9yV2ZzanRwN2tSM1ZZclBfRVJWZTlZU3RONExYb29SNV9FVzhKMWJOZ3R3Ylc2WTV3UW1VZThaVHd4bEZYWHRLdWhUWHhSRmphVDVRQm1TLWlDcC1ISFZWMndtbEZ4VXBWR0VKcUJGM2NHZng4cEVhSmNJQ3V0TEhYYUdyMU9RU1BjaGVxaGdfbDlLRUFmcjBZUElhazdxUmRxVXpXUQ?oc=5",
+       "publisher": "ClashReport"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGRKcE8tc2VOUGVSTU42ZElGc1lTalQ5bnpmVG1VYWhkQ0ZmWEtoTXd0YnNFS0s0Q2preU9ockU2Uld2alRjZEI1UjVNUzdBNUtZb0dlNUY2VVh3RVdhWFd2R21KZ2xaZnUzcWQxeU1DU3VTU21aWGlnTG1XVndZclhSWFl3RDFhY3E0eTBMejNQd3NKQ241Uy1BLXN5Qkw4NE9xa3Zwd2V5S1ZMNS1nak82R2k0M21ZcUVxWDZUQ2FGQ3ptUHZuTmJJcFPSAdIBQVVfeXFMTnpYU0tLdjhhdnFiMVVscGozVDl2VUJxQmJ0RmcySkVJNzFhNHg3WDhvMHRGNmZLZjVEa0VMRjRzSUYwRTMtTFN6WmRpSHpJZ015LTdyZ3FsSFIzRGlWeHVRd09vOEZqa25EeFFpQUtMMEE3aFBxbmxJQnl0dndrazVSTUlCQzIzZUxqeXE2T0lOLW92cWZSa0l4eVlUdDZZZVhHUlpRM0k5QXZEamZuajI4SFlna01rN0xzcUV6cFpFck95WTc3UlB4R05BbVFHbE53?oc=5",
+       "publisher": "Ukrinform"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1VTdGxua0pnczV4TE5LeVM2cmZ1VFdMdlVJNHUtU3VBQ1gzVHE4cVVlblZpazZqWHoxOTBtdzR0TUFMMk52RzB5MmN3YlE5VlBCWEFUY253RmhRS2ZxQUZiX3JSWkFqMzR6WXFIOXdvVkdXTGF3T1dMSzViYkxkbmp4cEpxdWJTbFBYOE5SVXVBSlV5dGc?oc=5",
+       "publisher": "The Kyiv Independent"
+      }
+     ]
+    },
+    {
+     "name": "東翼增派兵力或擴大空防任務",
+     "summary": "路透12月21日引羅馬尼亞政府消息人士稱，北約盟國過去兩週向羅國運交無人機干擾與攔截裝備，預定1月運作；法國10月下旬派大西洋2型海巡機暫駐米哈伊爾．科格爾尼恰努基地後，又有4至5個北約國家在黑海區部署同類飛機。屬匿名消息，北約未正式證實；只知報導日期，observedAt以該日00:00計。",
+     "sources": [
+      {
+       "url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+       "publisher": "Reuters（Cyprus Mail轉載）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukraine_front",
+   "name": "烏俄戰爭",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、2 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "能源設施遭打擊比例上升",
+     "summary": "俄軍12月22日晚至23日上午以飛彈與無人機攻擊基輔：基輔獨立報引DTEK稱烏克蘭國家電網公司下令基輔市與基輔州布羅瓦里、鮑里斯皮爾兩區緊急限電，記者目擊市中心等地停電、停暖、停水；澤倫斯基稱能源與交通設施是主要目標（烏方說法）。半島電視台引俄國防部自稱打擊基輔等地能源與港口設施。",
+     "sources": [
+      {
+       "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+       "publisher": "Kyiv Independent"
+      },
+      {
+       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+       "publisher": "Al Jazeera"
+      }
+     ]
+    },
+    {
+     "name": "戰線推進或撤退（外部評估）",
+     "summary": "ISW 12月24日評估（外部評估）稱，俄軍12月23日在奧里希夫方向以下車步兵推進至馬拉托克馬奇卡（Mala Tokmachka）西南，烏克蘭觀察者馬舍韋茨稱由俄第42摩步師執行；同日烏軍在胡利艾波列西北反擊。ISW另稱蘇米、哈爾科夫、庫皮揚斯克、康斯坦丁尼夫卡、多布羅皮利亞等方向沒有確認推進。事件只知日期12月23日。",
+     "sources": [
+      {
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-24-2026",
+       "publisher": "ISW／Critical Threats"
+      }
+     ]
+    },
+    {
+     "name": "俄國動員、召集後備或徵兵法令變化（高於 30 日常態）",
+     "summary": "12/27 2 家媒體報導後備召集、延長役期或動員法令：Putin Signs Decree for 286,000 Conscripts in 2027（近 3 天 56 則，高於 30 日常態 P90 4）",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wRjRiRVA4QUNCd0RnUzJDR0gxbDZ5eHA1LUVQaWlhcldiS3NtUGpQSm11c0tUYjJlYnVV?oc=5",
+       "publisher": "Howl.link"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdHlGeko0U2JIVDV4dnlPTFhyNGpCUmJFc2xGYnFjQ3FORlNRU1hwb3J2bFB6blFHVlVxLVNIc18yd0Q3UlFNVjFiU3lvMndOcWNTSmVMNlg1RmpuRTFyeFEyVWV5cFNCWlZ1V29FMmpWbVBFMWdNc2txUlFTZDVjTWdneHRoQ0VkYmp0eVNaQk5RSkNOMmRWT2xHa1UtTGFNTWwxakNwM2QyYjJ4SjdMSFhPclhlOTZNV2llby1WN0cwR3NIbzVHWG9oMi1YRS1iNWdyMVhIUlVscU00MW5xQzlQRQ?oc=5",
+       "publisher": "la Repubblica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korea_peninsula",
+   "name": "朝鮮半島",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻",
+   "triggered": []
+  },
+  {
+   "id": "south_china_sea",
+   "name": "南海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻",
+   "triggered": []
+  },
+  {
+   "id": "middle_east",
+   "name": "以巴、黎巴嫩與紅海",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": []
+  }
+ ],
+ "reports": [
+  {
+   "id": "middle-east-ras-isa-fuel-vessel-strike-jabal-sabr-taiz-20261225",
+   "title": "葉門拉斯伊薩燃料港12月25日一艘卸油船遭空襲：胡塞稱沙國所為、2死10傷，同時宣稱奪下俯瞰塔伊茲的薩布爾山",
+   "theater": "middle_east",
+   "asOf": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "iran-navy-east-west-hormuz-mine-claims-araghchi-tass-no-talks-20261226",
+   "title": "伊朗海軍稱12月25日晚荷莫茲以東再有兩艘油輪觸雷起火、26日增至第三艘：阿拉格齊向塔斯社稱與美國沒有認真停火談判",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-26T06:38:00.000Z"
+  },
+  {
+   "id": "europe-finland-porvoo-suspected-russian-aircraft-violation-20261225",
+   "title": "芬蘭國防部長稱12月25日晚一架俄軍飛機疑在波爾沃外海侵犯領空：距擊落疑似Kh-101巡弋飛彈僅兩天，政府已立案調查",
+   "theater": "europe_security",
+   "asOf": "2026-12-26T04:35:00.000Z"
+  },
+  {
+   "id": "ukraine-kyiv-ballistic-1h-after-truce-eucom-24h-holding-20261226",
+   "title": "首段聖誕停火12月25日23時01分屆滿約一小時後，基輔26日凌晨傳出彈道飛彈爆炸、市長稱關鍵基礎設施遭擊中；美軍歐洲司令部稍早稱停火前24小時大致維持",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-25T22:21:00.000Z"
+  },
+  {
+   "id": "iran-irgc-sts-tankers-mine-claim-bessent-lying-ukmto-80pct-20261225",
+   "title": "革命衛隊12月25日再稱兩艘船對船轉運油輪在荷莫茲觸雷起火、伊朗兩天累計稱逾10船：美財長斥「說謊」，UKMTO週報稱通行仍比戰前少約八成",
+   "theater": "iran_gulf",
+   "asOf": "2026-12-25T12:19:00.000Z"
+  },
+  {
+   "id": "europe-finland-kh101-stubb-haapajarvi-depot-ambassador-20261225",
+   "title": "史塔布12月25日稱芬蘭擊落物「極可能」是俄軍Kh-101巡弋飛彈、內有炸藥：空軍司令稱飛向軍火庫，芬蘭召見俄國大使，警方仍以危害公共安全立案",
+   "theater": "europe_security",
+   "asOf": "2026-12-25T18:27:00.000Z"
+  },
+  {
+   "id": "ukraine-truce-first-pause-ends-4033-drones-eu-continuous-ceasefire-peskov-20261225",
+   "title": "首段聖誕停火12月25日深夜屆滿：烏軍總參謀部稱一日101場交戰、4,033架自殺無人機，歐洲七領袖促三段併成一段，克宮仍只認三段",
+   "theater": "ukraine_front",
+   "asOf": "2026-12-25T09:10:00.000Z"
+  },
+  {
+   "id": "taiwan-indsr-official-ships-881-3x-normalization-mnd-7-sorties-20261225",
+   "title": "國防院學官12月25日分析國防部數據：今年1至11月中共公務船881艘次、約去年同期3.4倍，6月起由低頻轉為常態高強度；同日共機7架次全越中線",
+   "theater": "taiwan_strait",
+   "asOf": "2026-12-25T07:30:00.000Z"
+  }
+ ]
+}
