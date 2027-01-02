@@ -1,0 +1,461 @@
+{
+ "generatedAt": "2027-01-02T18:45:11.029Z",
+ "ruleVersion": "iw-v6-trial",
+ "theaters": [
+  {
+   "id": "taiwan_strait",
+   "name": "台海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻；另有 2 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "中國海警進入金門、馬祖限制水域或登檢台灣船隻（2 家以上媒體）",
+     "summary": "12/31 3 家媒體報導中國海警進入金門、馬祖限制水域或登檢台灣船隻：陸海警環台巡查升級！港媒爆「東西兩線」出動 聚焦金門、台灣東部",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMDNHdEp0WjdJS0kzOUhHcUhCRUhQeUd2TEtMQ2RWSmNMcEtYN2NUZmw2YVR1ck5IdklyZ21KcjA5b3NxN1ppVUJ1Mzg5Vms5N2NKMlByQ1dqNW1lcV9PbUlDajJhNll2T01sM3JNeVhxdjBLQ2Q1aHAzcDNmekZ0cDgzRWNzUm93aVRKVjQ1MzQ3Vy1Uam9lbVRjdndsd3ExZGI2NGs2aXg5VXlqbVlJbHNENEZRWGRReDgtVm04N1pDTmRaZlliODZlaXdsV0JYb2tRcXV6RE1BaXFjRnNyQzhPdDVPSy1YZ2V3a3NEZ1ZRRzVRR050QjRtdGM0X3l2dXZMZnJBclNIM0FBcFJiRGxLMF93V2QxNElDWWl5WjcwVUM4TnJaUnRqcXUycGtCOHRLUVoxMFlEbGM3Sk5peExpZm1FX3ZKb2pRdGIwa1p5WWFLSUoyM2d6MnZteGZy?oc=5",
+       "publisher": "Yahoo新聞"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GZkNIX2VsZzNRVVB6akNpd0dDUnpCT3dQY09HdTl2WHp3NjVIOGJVUXB2OWFIdXUzLUxOd2hQTHlyODl3VkdmdjNubEgxYlp1bm5QTXdzLWRHaDhTZ2NWLWlkOVhSWFhfMDNISG54V2t3cHpyRU1R?oc=5",
+       "publisher": "VOCO News"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWWZhMWlKNGVoVTdNM0hDVndnUnZTUVIzeUlVYkFWV01va3prV0M2VFF0VWZBbHZ1V2RJTTRLWG5Kdmh5bjlRQ1ZWbFVzSzg?oc=5",
+       "publisher": "公視新聞"
+      }
+     ]
+    },
+    {
+     "name": "全球新聞對台海報導量異常升高（GDELT，高於 30 日 P90 且達中位數 2 倍）",
+     "summary": "2027-01-01 全球新聞對「台海」的報導量強度 0.133%（前 30 天 P90 0.078%、中位數 0.040%），關注度異常升高。報導量是反應性訊號，不等於事件已證實。",
+     "sources": [
+      {
+       "url": "https://www.gdeltproject.org/",
+       "publisher": "GDELT Project（全球新聞資料庫）"
+      }
+     ]
+    },
+    {
+     "name": "海巡署官方新聞稿：中國海警闖入金門、馬祖、東沙限制水域或在台灣周邊「巡查」（試行，只顯示）",
+     "summary": "海巡署近 72 小時發布 1 則中國海警闖入或侵擾新聞稿：針對中國海警宣稱「中國海警三門艦編隊位中國台灣島以東海域依法開展常態化執法巡查」 海巡署嚴正駁斥中國海警「假執法、真騷擾」之認知作戰（近 30 天共 6 則）",
+     "sources": [
+      {
+       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170780&ctNode=650&mp=999",
+       "publisher": "海洋委員會海巡署（官方新聞稿）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran_gulf",
+   "name": "美伊戰爭與荷莫茲海峽",
+   "level": 3,
+   "levelName": "高度警戒",
+   "reason": "2 項獨立主要指標觸發，且有官方或獨立來源",
+   "triggered": [
+    {
+     "name": "美軍打擊或攔截行動",
+     "summary": "美軍中央司令部（CENTCOM）在X發文稱，美軍12月28日（僅知日期，以00:00 UTC記）偵測到伊朗革命衛隊從伊朗中部沿岸發射一艘疑似準備布雷的無人艇，美軍飛機以精準彈藥將其摧毀、未及布雷。Shafaq News 12月29日報導並引述該貼文；這是繼11月29日後同類打擊。伊朗海軍同期另稱油輪觸雷，未獲證實。",
+     "sources": [
+      {
+       "url": "https://shafaq.com/en/World/US-destroys-suspected-Iranian-mine-laying-vessel-in-Strait-of-Hormuz",
+       "publisher": "Shafaq News"
+      }
+     ]
+    },
+    {
+     "name": "波灣／荷莫茲／阿曼灣船舶遇襲（2 家以上媒體，UKMTO 抓不到時的備援，只顯示）",
+     "summary": "01/03 5 家媒體報導波灣／荷莫茲／阿曼灣船舶遇襲：Vessels struck nearby Saudi Arabia's Jizan and UAE's Fujairah",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1BpU19PTDQtRk5fODItRktjZnVkZkwxQ3l6MTRLLWhFb0tySGxqaTlvcmNYRTZCaDd4cFBBVXdxdGlfbkFZaUJfblcwaWxZb0hucHBrdFYxd19PRGlJOFZ0YnB4Z2Z1RTVmSjhPaVBncTJjMjdSb292VnYzOXpuMExaZ0hFN2didlNwLVZJY3RkZGZ5TFNjUVB3NEVraHdhM0gwNk1RaWhYS2lKRVRqSmZDRTUydGs?oc=5",
+       "publisher": "Middle East Eye"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTIzOGlRWW5KQkgyVW5HRWdLYllfVXhBWGdVaUhlbzIxb0NiTlNfLXY4X19YcTd6OXJBMjhBT3d5VVZsTy1BUjFNZlh3eHFrdW9oakRTZ1B4QWJ2d3h5QUFDT21oNUZvdGx4MUtHcXp0U3pIRFd4X1h4bnlMREt3dHhuREFSUQ?oc=5",
+       "publisher": "Latest news from Azerbaijan"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLOTZsY2k4TTg5eGVRdXkxZGZ2MmE4TFpqRjVmTEVkejFoVzhybDFGLTg0RDlObEYtcEdYeXRUb1NaSHhKcEJpU3ZHUEdSVThWZ29rWEpQQUw?oc=5",
+       "publisher": "파이낸셜뉴스"
+      }
+     ]
+    },
+    {
+     "name": "美軍海上封鎖持續或擴大",
+     "summary": "海灣新聞12月30日（只知日期）引反核伊朗聯盟（UANI）稱，至少53艘載運伊朗原油與油品的油輪滯留伊朗外海，自7月12日後未再追蹤到原油輪突破美方執法；同文稱伊朗要求先解除制裁與美國海上封鎖才進行談判。美方封鎖持續，未見解除。",
+     "sources": [
+      {
+       "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
+       "publisher": "Gulf News"
+      }
+     ]
+    },
+    {
+     "name": "國際原子能總署報告、安理會表決等國際組織行動（2 家以上媒體）",
+     "summary": "01/02 6 家媒體報導聯合國、IAEA 或北約等國際組織行動：Iran seeks UN Security Council meeting after new US-Israeli strikes",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1pTekFWNHJpc05PZXpyRXFRcHVYWkdtamlkS1BhWElkM1Q2NHVqUl9LbkhMTjNaRkVlanlpUTM3ZGtkZnhpLUVucmxfWE41ZmVVVTJRckRRbU5YWG82OERVMEEzRlp4Qi1yMEFBRW1KbmVNNjBlQ1k4Ujk1NlA4WE1qS0JBRXhaTXpQZk9pVk4?oc=5",
+       "publisher": "Yahoo"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjF1ZXNXVkcwVGNwakVoOVRGZVJmSTBPaVEyWTBncndCSTFUSFZNT3B2elAxblNoZV9XNk12SmtXUHhQWUFTeTJCRUF0TG5PVlBOc203cEY0d2dkcnhBOUlOZ2dZU3A2eHFieHgtZ2NPLU1uRDQ2QVl0bXRLZmlYOXllXzZoMjI1QXBWcHJWaGdFWF81eGR5MEE0eklzZC11bTVWRnlza2VNSWdhMkVfWW4tSkZPd0lj?oc=5",
+       "publisher": "The Tanzania Times"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYlIzazlWQ1hES1Y5cmtXQ0wzZEFndWQ3bmN5Tlk1SDJSTFhkaWYxX3FUYUFoalkxdDNUVk5jWnd2LUpJdkVRSmZjNHdnVHQya2lGeTBUWi1WekJBZEpnU2V4VUlFOU1ma3hRaW92dDJHZjFtZndJWDAxS3lFeEIzdnVUMXJ6MmJLczVMY0p2MFpaRll3ZWpVQVBWRmdZQnR1V192UHdGNGtPQkVEWGNUeFAwcDFFd3hjWXVCMFpja1diVE5jbDZZUWZDaXVNeHhvc2o1Zm0zbDVaTmVfa01xZG0xQ0c5eXlZeVk3eEp3?oc=5",
+       "publisher": "Business Upturn"
+      }
+     ]
+    },
+    {
+     "name": "伊朗緊急狀態、斷網、民防或物資收儲",
+     "summary": "01/02 3 家媒體報導緊急狀態、戒嚴或資訊管制：Iran experiencing ‘near-total internet blackout’: Netblocks monitor",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE9HazJ4eXpJYl9ibjRxS3RzdjNUTzVJeDR3NEFEcE9DenhNVlRCVDh5S2piaW1yMzREalBtWnFKd2VMOW5EVFBHS1l4Tjg5VkNBUVNndkRGRzdkdEtXN1Fsa3JVcGlyU1hSWDY4X3g2dG1IWU9sMVk2Y0hmbV9OYjdlQ2JoMEF5N0VWSm4xcHIzcmVHbGU0S1dBWTB1eUZhRWtQQkhfUlB5ZmdlRnc?oc=5",
+       "publisher": "Arab News"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43dmVYdXlfSlgxZ3U5QkJZdGJhdUJiWDBSN0hHVVdqRWlIbkR3TERYbU1kbnlOank3OW9zV1FMTWhrVHlMZENHN1pXeGkyRmM?oc=5",
+       "publisher": "매일경제"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41UUtuaEhLRTBac1VDbG9SSE1GVjNHMmNSeWhrWUNEb1ZyNXpOUHZCam9RYlhGSzk2VS0tTFlOV2lfNXJrZFZfMDVEY3l2ZVkyY1c1bm52UzFTcGdXUFN6RnNDUm9uMm90MDFFX0lB?oc=5",
+       "publisher": "news.sbs.co.kr"
+      }
+     ]
+    },
+    {
+     "name": "撤僑、使館人員撤離或旅遊警示升級（美英日台官方公告或 2 家以上媒體）",
+     "summary": "美國國務院（Travel Advisory）：Bahrain 等級由 3 升為 4（Level 4 Do Not Travel）；Bahrain - Level 4: Do Not Travel；近 14 天共 5 則",
+     "sources": [
+      {
+       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html",
+       "publisher": "美國國務院（Travel Advisory）"
+      },
+      {
+       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+       "publisher": "美國國務院（Travel Advisory）"
+      },
+      {
+       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html",
+       "publisher": "美國國務院（Travel Advisory）"
+      }
+     ]
+    },
+    {
+     "name": "外交關係變化或安理會緊急會議",
+     "summary": "01/02 41 家媒體報導外交關係變化：Iran calls for ‘emergency meeting’ of UN Security Council over US-Israeli strikes",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObGlaWm1LZWNhTlRaVUxyVktLYTlJR0tvaFRnd2hJck80S3E4SlhSTkU0OGNWQlJmR0xxMlNZQjlCdzdGdTRXbHQ4d2Y1UkpQUm5BRTFkM3FjWXlwVHJ6NVZER0x3RWtwLVpQMGtFS2NIY0lrc3RDUHpmdGczUnRkU0U0MFM3TEFqb2xwWGtmbllmWHdVb3dJRjgtSzN5OG5mUjNGV1Ewc0Uxa29GSlJTVklzX0UxQkt0R0hKMlEwVkxBTXM?oc=5",
+       "publisher": "The Times of Israel"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53OVlGRXdjSGxETnlQTThMR1BCRTRIUng0Z3pBVjhtcWMtX2NnQXN1Y2RMMGdLVTdCS1pMcm1RS0RNdTZUZ1plMWFnNkVrMU1xanc?oc=5",
+       "publisher": "Iran International"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjBWcVVyQXllY2lWZ1pFZ2ZKRUhvWldNekx0Z0lMcngzZWpKaVhCV0dqOUJmNFpRX0QxRnlKTWtrR0d6d19mWUllcDZzMWtRcjNFVkdDUzRYVTJoU0VlNG55N0lFVFpHd2VOLUtrY2tUOXBfekI2S2RTSmYzSmdjVkl4UUxEUHZJb2RrYkpfV205Ukw2TjNVY1dsakYtZw?oc=5",
+       "publisher": "WANA News Agency"
+      }
+     ]
+    },
+    {
+     "name": "荷莫茲航運戰爭險上調或航運公司繞道（高於 30 日常態）",
+     "summary": "01/02 3 家媒體報導航運戰爭險上調或航運公司繞道停航：US military suspends Hormuz transit support for shipping companies, Bloomberg News reports（近 3 天 3 篇，高於過去 30 天常態（P90 1））",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+       "publisher": "Reuters"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3FpRllvMUw5cG82aWdPNXM4cmVRbXV2Y3h4QXpHZ3JxVHBmeXFDN0xzUHR6M2JZT3hEM19NaF94c21CQkpkSElSLVhaVHMwSm94cjc1TnVtc2lxSjRVMmFTT0VlUTdsbjgzX1NTZFVnN2Y0X2tpR3MwQXRBRWYwUzB1dEZLOXVWMTlrRVFoY2gxVUw3TDc0SjhNNGJRX1RuUC13a3E0VnFGM0Mw?oc=5",
+       "publisher": "Lloyd's List"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXJFSkRMSUdSU1htWTktU1hmdEdrSWlSS0ZmRVF2RzFiTGw5YU5uRGdJV3Q3V1FJbDUwdDFvdjFUaVVIbElRNnpGdGFVYWNNZzlHUi1BU3lCM0dTLU5kN2E3X2ZkREZhNVpsa1BTR1NZOTRlUVJCUFJ4OHY1bHJBcW9URFlLU1BrOUpfVlc5WVZzdENwcXFkTkZDMkw0bGlRMi00eTN6czJ0b28?oc=5",
+       "publisher": "IranWire"
+      }
+     ]
+    },
+    {
+     "name": "美軍航艦集中中東海域（USNI 週報 2 艘以上）",
+     "summary": "USNI 12/28 週報：中東海域有 2 艘航艦（門檻 2）：Theodore Roosevelt（Arabian Sea）、George H.W. Bush（Arabian Sea）。",
+     "sources": [
+      {
+       "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+       "publisher": "USNI News Fleet Tracker"
+      }
+     ]
+    },
+    {
+     "name": "新制裁或航空公司停飛（高於 30 日常態）",
+     "summary": "01/03 5 家媒體報導航空公司停飛或領空關閉：US-Iran War: Over 14 airlines cancel flights as global disruptions hit Nigerian travellers（近 3 天 99 篇，高於過去 30 天常態（P90 1））",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUU1fRXMwTVFyQ1hxbGdEY0M1Vkljd01QZS1YaE9BVXZrTmEyazNhRGVmYkpCajFLbDFQVTlwc2NSSTJxRUdkTE4xQmRCMXFPMjlSLWowNWNqODNlWmJsdlhBV0RwNDgxZmxHMU5qNkVvUFpYNmJzWVJBU2RIeVNRYmo4NWJ2ZUFSdGpkaF83c0hRZlZ2RlBGWDBMZ2swR2ZOYW5xMGhmUkNXZWV6?oc=5",
+       "publisher": "The Sun Nigeria"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai1mb3k5MUJiaVVHYTljZkpUSUZYWmpvd3hIQTlTazBFLXFYc1FsZDJMenUzOFJ1ZUFqZXRGOGxhem9JSWZYQ3dYQjNYOTRIaDBVUkJqV08zRFYwVHlEaUZEUzN4dzlnV0lBNnMyX1oxSnRBdnNyRF9lZEEtcUYtdnlHeDNPX3NNa1JXNk1WU053VGpMTDlBdDlxR1A2VkZVYzdrV3dWOWRPYkNjX0hGR1dSUXBMbGc?oc=5",
+       "publisher": "Investing.com"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblNZaWpYTE1faVUzTGVEemFUbEtFSnFoRG5TaU5qRk1aSUpQMnlmZkZGSTUyekZLcDI3TjVGX0toNWNOcmFkVFVUYXNSdjFhajhCd21qWUZab3NRU0ttQzFGWEVGbXA0LUxxLUNFVVpyZ1VraGdLMDVHYXZBZVRyS1psTzBCS2lTRXZaeDNidXJqSloyYnBtMmZERUtNRktzakJyanp2ZlhoV0lDZXYwS0Yzd3JtM1pUbDY5bFlHajcxV3pwMjJMNw?oc=5",
+       "publisher": "The Times of Israel"
+      }
+     ]
+    },
+    {
+     "name": "全球新聞對荷莫茲報導量異常升高（GDELT）",
+     "summary": "2027-01-01 全球新聞對「荷莫茲海峽」的報導量強度 0.603%（前 30 天 P90 0.404%、中位數 0.246%），關注度異常升高。報導量是反應性訊號，不等於事件已證實。",
+     "sources": [
+      {
+       "url": "https://www.gdeltproject.org/",
+       "publisher": "GDELT Project（全球新聞資料庫）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europe_security",
+   "name": "歐洲與北約東翼",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、1 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "波蘭／羅馬尼亞／波羅的海國家領空遭侵犯",
+     "summary": "01/02 3 家媒體報導領空遭侵犯：Poland sends Russia formal protest with photo evidence of drone incursion",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWGJ0N2ROcHo1c1lIb0hqaDhObENvWDI4THJzb2ZHZTlyOElYNzN3aUxPcFU3aUdCYzg5U1JOcmFPUHAzWGNjdmxGNWxuWTRTMWJ5NWNJWG1mVkxUY3Z2MWJqc3RGRXpib3RVSVdqamdZODQzMHd4TGtoUVZEalQ2UGtDaW1TVFgyZWFrNVpvR21Ya1dmLVRRVA?oc=5",
+       "publisher": "RBC-Ukraine"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGo3Y3NESHVNUGlaM0JxMkFzSVlHeXU3VjVqeXd2VTVZdmFiWDU1bmU4ZGkxbW5QY1pNdXI0VGFtVFZRaE0zOUhwOGJTTzJnajAtWjVoUlN1dVo0dHRodG5HODVBaWFRc3BHNGNOTHFlb2RoVF94dkJGNDcwZnBjUHd1b2pIdktLRkFxQmlrbXh3ZlJuSmUxU09jcHVoYmwtQ1BraldEZ1JxNUJFUTRSVV9UQnk4TXQzUlZBbm13ZWNpOWxWMFFFNklEZHh2Smc?oc=5",
+       "publisher": "UNITED24 Media"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXBUS1dhcENNX2NfTkZyanhXRGpPR0YwYU9mVmJPUVkzaXM0ZWVwcVJmVzJHSGVXVDdRWUhxcWkxS2pZc29yT3p6NTZxTUgwWDNtdElrelB2WTBSYkxkZE1VMW0zSEF0RGE2WG10cHk3NTNiZ3FVQlluTWZ4T0ZmRU1lNHJYZDFPYktGTjJ0NWsybV9EWFpTR2E5blZEZWlJTHZ2ZG5Cc0V2UTIzVzZReDdjVlA3VUlvVzVKWmpKdDNwSlhQ0gHAAUFVX3lxTE5DYXJVTHhsN0hqb1I5YWNGUTFNUThzbWllS1B5eXRSTnlrZjN3TG4tM1JKTG9nRVRCUktaVENvQlhFWFZxc0tSVEZJZTM0YnBsOEJoZVhoZ1hFX1RwZXpYMTB6NlYyVTdxSnQ1UTVJQzVIOEhZSGlVWERoRXdoOWFUUno4alE0RkhMSGNuVm9MaUx0Mm41NXFudDBFLV9JZ05POVBleVRFQmRJd1RuYlVJeVJMLUJyN3JjTnpQM1dpVA?oc=5",
+       "publisher": "The New Voice of Ukraine"
+      }
+     ]
+    },
+    {
+     "name": "東翼增派兵力或擴大空防任務",
+     "summary": "芬蘭公共廣播Yle 12月28日報導（只知日期），一名未具名北約高階軍事官員以電子郵件證實，北約計畫1月在北部地區部署AWACS空中預警機加強監視，回應芬蘭12月23日擊落疑似俄軍Kh-101與波蘭邊境無人機墜落；報導並稱週末已有一架AWACS自希臘飛入波蘭空域。基地、架數與期限未公布。",
+     "sources": [
+      {
+       "url": "https://yle.fi/a/74-20264138",
+       "publisher": "Yle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukraine_front",
+   "name": "烏俄戰爭",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、1 項次要指標觸發",
+   "triggered": [
+    {
+     "name": "能源設施遭打擊比例上升",
+     "summary": "基輔獨立報12月30日稱俄軍夜間至上午以15枚彈道、40枚巡弋飛彈與350架無人機襲烏，哈爾科夫市與州全面停電、敖德薩大部斷電斷暖斷水、第聶伯羅彼得羅夫斯克州緊急停電，克里維里赫礦場斷電致223名礦工受困。Meduza引俄國防部自稱擊中基輔與利維夫州兩座變電所（交戰方說法）。",
+     "sources": [
+      {
+       "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+       "publisher": "Kyiv Independent"
+      },
+      {
+       "url": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
+       "publisher": "Meduza"
+      }
+     ]
+    },
+    {
+     "name": "戰線推進或撤退（外部評估）",
+     "summary": "ISW／Critical Threats 12月27日評估（外部評估）重點寫明烏軍近期在康斯坦丁尼夫卡方向與恰西夫亞爾戰術區推進，並引述烏克蘭觀察者馬舍韋茨稱烏軍清除維羅柳比夫卡等地的俄軍滲透區；俄國防部宣稱攻下利曼與新卡夏尼夫卡，ISW評估不可信或嚴重誇大。",
+     "sources": [
+      {
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026",
+       "publisher": "ISW／Critical Threats"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korea_peninsula",
+   "name": "朝鮮半島",
+   "level": 2,
+   "levelName": "升溫",
+   "reason": "1 項主要、0 項次要指標觸發；另有 1 項背景訊號（反應性或只顯示，不計入）",
+   "triggered": [
+    {
+     "name": "北韓彈道飛彈發射（海上保安廳航行警報，或 2 家以上媒體）",
+     "summary": "01/01 2 家媒體報導北韓飛彈發射：North Korea Expected to Bolster Medium-Range Missiles Aimed at Japan; ICBM Test Launch Als",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYVJzc1JvVjlOV29UQjBFd2JzSl9TQ0owMTZxUUFhZFdBbHBTWks1MUs2VXJ0N0QxQTJ0M2k5amtlWUt0ZEcwN3UxWW42QlM3amZNWElEanE?oc=5",
+       "publisher": "뉴스1"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05aE9NWXhqZDhsRjZYVW5ubUVwNThxNmdBTWZMRkg2aWNKRGZya1hjWVRScTFWMno4a2dhM0NsdjRXQTJYVi1lcURVVVdmZUdBYW1N?oc=5",
+       "publisher": "매일경제"
+      }
+     ]
+    },
+    {
+     "name": "全球新聞對北韓飛彈報導量異常升高（GDELT）",
+     "summary": "2027-01-01 全球新聞對「北韓飛彈」的報導量強度 0.176%（前 30 天 P90 0.113%、中位數 0.033%），關注度異常升高。報導量是反應性訊號，不等於事件已證實。",
+     "sources": [
+      {
+       "url": "https://www.gdeltproject.org/",
+       "publisher": "GDELT Project（全球新聞資料庫）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "south_china_sea",
+   "name": "南海",
+   "level": 1,
+   "levelName": "常態",
+   "reason": "沒有指標超過門檻",
+   "triggered": [
+    {
+     "name": "南部戰區演習或美菲聯合巡航",
+     "summary": "12/31 5 家媒體報導南部戰區演習或美菲聯合巡航：解放軍黃岩島戰備警巡",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpSnhGVTdXbmJ0T2FvU0oxUG1WRUFnSUd3TlE3Tk8zTXU2SmFQZ2NFdmRWUGlNV0JjSG9sX09QTDNVYmJBSVVtdmVqcUo1eERvcHF0SGZXX3k4Y3dSd21HMGlUWF8wdXRE?oc=5",
+       "publisher": "澳門日報"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ekV4MmpRV2xmVF9ZdzZrcWhLR1dTT2U5bldEeVVNWTdkQW93T0t6WV8zZV8wNmI0WFNJSGFSSHkzdVBWNkZEX1ZDUVpyUl9sR3hQNDdrWnQ0RHoxVGFqd3EydUR5M3c3a3Mw?oc=5",
+       "publisher": "中時新聞網"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ucy1GSHMzcVZvUWYyaDk5dWVQRjJ2cU1GZVZWWXg2c212TVo2NjMybG5EaEJLSnV0OU83SHI5dUM0QlZtd3VrNGR4Q0hCR0JaWUpOMXdpNWZVZ0lQcmlPTGZwYXVFSFg1Zjdlc2VqU3JyckJn?oc=5",
+       "publisher": "大公文匯網"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middle_east",
+   "name": "以巴、黎巴嫩與紅海",
+   "level": 3,
+   "levelName": "高度警戒",
+   "reason": "48 小時內曾達較高等級，暫不降級",
+   "triggered": [
+    {
+     "name": "以色列緊急狀態、民防或醫療備戰",
+     "summary": "01/02 3 家媒體報導緊急狀態、戒嚴或資訊管制：Israel declares state of emergency",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlpfckhJeXlZbHFXbHZ3TmpWUUFJNW1jajd5V2EteUpzYXliTDR0M2hLbHhmZmNkMTN5SFptcEV4LXhZZ2thYW1QRmpDQkZKOHRPNWQzQU1oN0V5NmlTZVEwcTJVYVBZSW1IN2lXZ2VmZEZPejhoRVVVbjF1MzdrdjYxcUhjdw?oc=5",
+       "publisher": "Breakingthenews.net"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzI5S1R6ZzF5ODk2SmF5eWRrWkRTMS1lcGJYWWd2dmMxWVZVYlN3ZExvRnd3UnJ3dXZVdXA5TG4xNFJIZWdGSHV2Mk9pM3FUSnNzcGtia1VYMnhpT0h2R3E1c0tpOG5fOElKVHNqTmxQcXdmVDNORlhOX20zUzJoSlBpNndIWW1GMnpPajdWTk9paVdxVnZQMzk2dHNBTkR5YWhMN2d3UUtXYVBjYTh4MnpCV2haRWY2RHVpUlFUZXo?oc=5",
+       "publisher": "Report.az"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWRrQkoydjNTdTA0cTJSMHNBVlJLUWlILThMcmFsYUZjMVhhMGhpVXVpV0FITS1KZkFaRzJjdEY5amlLSW9OQjJGb0YzcW9wcHVoX010bW9VREptNC1ObXRJZ0hLdG5GV25UMi1oWDl1WTlsckpaLWdNTWJNMjVsLWxlRk9vMTlyX2tpclkxaDRETnp1a3ZFN1psZ3YxZVhtRlJNeWJ1TUE4VTNINUpRTDduc3BLdG9DWXQ2NkZaV3JpUQ?oc=5",
+       "publisher": "Baku.ws"
+      }
+     ]
+    },
+    {
+     "name": "撤僑、使館人員撤離或旅遊警示升級（美英日台官方公告或 2 家以上媒體）",
+     "summary": "日本外務省（海外安全情報）：イスラエル、パレスチナ 公告含撤離／儘速離境字樣；[危険情報] イスラエル、パレスチナの危険情報【一部地域の危険情報のレベル引上げ】；近 14 天共 4 則",
+     "sources": [
+      {
+       "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T001.html",
+       "publisher": "日本外務省（海外安全情報）"
+      },
+      {
+       "url": "https://www.boca.gov.tw/sp-trwa-content-3101-a726d-1.html",
+       "publisher": "中華民國外交部領事事務局（旅遊警示）"
+      },
+      {
+       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html",
+       "publisher": "美國國務院（Travel Advisory）"
+      }
+     ]
+    },
+    {
+     "name": "外交關係變化或官方言論升級",
+     "summary": "01/02 29 家媒體報導外交關係變化：Iran calls for ‘emergency meeting’ of UN Security Council over US-Israeli strikes",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObGlaWm1LZWNhTlRaVUxyVktLYTlJR0tvaFRnd2hJck80S3E4SlhSTkU0OGNWQlJmR0xxMlNZQjlCdzdGdTRXbHQ4d2Y1UkpQUm5BRTFkM3FjWXlwVHJ6NVZER0x3RWtwLVpQMGtFS2NIY0lrc3RDUHpmdGczUnRkU0U0MFM3TEFqb2xwWGtmbllmWHdVb3dJRjgtSzN5OG5mUjNGV1Ewc0Uxa29GSlJTVklzX0UxQkt0R0hKMlEwVkxBTXM?oc=5",
+       "publisher": "The Times of Israel"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53OVlGRXdjSGxETnlQTThMR1BCRTRIUng0Z3pBVjhtcWMtX2NnQXN1Y2RMMGdLVTdCS1pMcm1RS0RNdTZUZ1plMWFnNkVrMU1xanc?oc=5",
+       "publisher": "Iran International"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjBWcVVyQXllY2lWZ1pFZ2ZKRUhvWldNekx0Z0lMcngzZWpKaVhCV0dqOUJmNFpRX0QxRnlKTWtrR0d6d19mWUllcDZzMWtRcjNFVkdDUzRYVTJoU0VlNG55N0lFVFpHd2VOLUtrY2tUOXBfekI2S2RTSmYzSmdjVkl4UUxEUHZJb2RrYkpfV205Ukw2TjNVY1dsakYtZw?oc=5",
+       "publisher": "WANA News Agency"
+      }
+     ]
+    },
+    {
+     "name": "安理會表決、緊急會議等國際組織行動",
+     "summary": "01/02 2 家媒體報導聯合國、IAEA 或北約等國際組織行動：Iran seeks UN Security Council meeting after new US-Israeli strikes",
+     "sources": [
+      {
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1pTekFWNHJpc05PZXpyRXFRcHVYWkdtamlkS1BhWElkM1Q2NHVqUl9LbkhMTjNaRkVlanlpUTM3ZGtkZnhpLUVucmxfWE41ZmVVVTJRckRRbU5YWG82OERVMEEzRlp4Qi1yMEFBRW1KbmVNNjBlQ1k4Ujk1NlA4WE1qS0JBRXhaTXpQZk9pVk4?oc=5",
+       "publisher": "Yahoo"
+      },
+      {
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjF1ZXNXVkcwVGNwakVoOVRGZVJmSTBPaVEyWTBncndCSTFUSFZNT3B2elAxblNoZV9XNk12SmtXUHhQWUFTeTJCRUF0TG5PVlBOc203cEY0d2dkcnhBOUlOZ2dZU3A2eHFieHgtZ2NPLU1uRDQ2QVl0bXRLZmlYOXllXzZoMjI1QXBWcHJWaGdFWF81eGR5MEE0eklzZC11bTVWRnlza2VNSWdhMkVfWW4tSkZPd0lj?oc=5",
+       "publisher": "The Tanzania Times"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "ukraine-new-year-truce-holds-420-vs-6-civilians-kharkiv-child-1400-pow-done-20270101",
+   "title": "新年停火大致維持：俄方稱烏方違規420次、烏軍稱俄方違規致6名平民死亡，哈爾科夫一名兒童遇害；1,400名戰俘交換完成",
+   "theater": "ukraine_front",
+   "asOf": "2027-01-01T08:49:00.000Z"
+  },
+  {
+   "id": "korea-kim-munitions-factory-sam-intercept-claim-nampho-cruiser-icbm-units-20270101",
+   "title": "金正恩視察軍工廠、稱自製防空飛彈12月16日攔截多種彈道飛彈；兩個新戰略飛彈部隊1月起以機動洲際飛彈值勤",
+   "theater": "korea_peninsula",
+   "asOf": "2027-01-01T04:44:00.000Z"
+  },
+  {
+   "id": "iran-sohar-ukmto-283-bandar-abbas-qeshm-blasts-tehran-six-fm-20270101",
+   "title": "UKMTO：油輪12月31日深夜在阿曼蘇哈爾以北9浬遭彈體擊中；阿巴斯港與格什姆島傳爆炸、伊朗地方否認遇襲，德黑蘭將辦六國外長會",
+   "theater": "iran_gulf",
+   "asOf": "2027-01-01T10:50:00.000Z"
+  },
+  {
+   "id": "middle-east-houthi-26-drifting-mines-midi-riyadh-majdoul-missile-20261231",
+   "title": "沙國聯軍稱12月31日在紅海南部移除26枚胡塞漂雷、米迪港外再發現4枚；胡塞彈道與巡弋飛彈、無人機同日瞄準利雅德遭攔截",
+   "theater": "middle_east",
+   "asOf": "2026-12-31T19:09:00.000Z"
+  }
+ ]
+}
